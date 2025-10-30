@@ -63,13 +63,15 @@ A commit takes the staged changes and permanently records them as a **historical
 
 ## 4. Delete & Untracking files
 
+## 4. Delete & Untrack Files
+
 You can manage the removal or exclusion of files from Git's tracking system.
 
-| Scenario | Command | Description |
+| **Scenario** | **Command** | **Description** |
 | :--- | :--- | :--- |
-| **Unstage a Staged File** | `git restore --staged <staged file>` | Move a file **from the staging area back to the working directory** (undoing the `git add`). |
-| **Discard Local Changes** | `git restore <modified filename>` | Discard unstaged local modifications in the working directory and revert the file to its last committed state. |
-| **Stop Tracking a File (but Keep It)** | `git rm --cached <file not be tracked>` | **Crucial:** Completely tell Git to stop tracking a file and remove it from the repository's index, but **keep the actual file** in the working directory. |
+| **Unstage a Staged File** | `git restore --staged <filename>` | Moves a file **from the staging area back to the working directory**, effectively undoing a `git add`. |
+| **Discard Local Changes** | `git restore <filename>` | **IMPORTANT:** If the file is staged, **first unstage it** using `git restore --staged <filename>` before discarding local modifications. |
+| **Stop Tracking a File (but Keep It)** | `git rm --cached <filename>` | **Crucial:** Tells Git to stop tracking the file and remove it from the index, but **keep the actual file** in your working directory. Useful for `.env`, data files, etc. |
 
 ---
 
