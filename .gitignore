@@ -1,0 +1,11 @@
+# Ignore personal notes
+notes.txt
+
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore environment variable files (sensitive data)
+.env
+
+# Ignore all log files
+*.log

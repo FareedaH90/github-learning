@@ -109,10 +109,17 @@ The `.gitignore` file tells Git which files and folders to completely ignore and
 > **Example `.gitignore` content:**
 
 ```
+# Ignore personal notes
 notes.txt
-node_modules/ # ignore the folder and its contents
-.env # ignore the file that stores sensitive data
-*.log # ignore all files that have the extension .log
+
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore environment variable files (sensitive data)
+.env
+
+# Ignore all log files
+*.log
 ```
 
 > You should **stage and commit** the `.gitignore` file itself so the rules are shared with the team.
